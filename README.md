@@ -2,12 +2,12 @@
 
 **Construo sistemas quantitativos que se recusam a acreditar nos próprios resultados.**
 
-🇧🇷 Português · 🇪🇸 Español · — os READMEs dos três projetos abaixo estão nos três idiomas.
+🇧🇷 Português · 🇪🇸 Español · os READMEs dos três projetos abaixo estão nos 2 idiomas.
 
 ---
 
 Sou o autor do **[Radar Preditivo](https://github.com/rodrigogvieira98/radar-preditivo-estudo-de-caso)**,
-uma plataforma de inteligência financeira em produção — construída sozinho, do ingestor
+uma plataforma de inteligência financeira em produção construída sozinho, do ingestor
 de dados ao frontend: ~75 mil linhas de Python, ~36 mil de TypeScript, 234 endpoints,
 1.600+ commits, deploy automatizado e portão de qualidade bloqueante.
 
@@ -43,7 +43,7 @@ flowchart LR
 
 ### Como eu trabalho
 
-- **Medir antes de presumir.** Se é presunção, digo que é e vou conferir — não construo em cima.
+- **Medir antes de presumir.** Se é presunção, digo que é e vou conferir não construo em cima.
 - **Critério pré-registrado.** Nunca mover a barra depois de ver o número. Se o instrumento estava errado, conserto o instrumento e digo que consertei.
 - **Falha silenciosa é o inimigo.** Um processo que trava é pior que um que descarta, porque descarte aparece no relatório e trava parece lentidão.
 - **Controle antes de concluir.** Número velho sob condição nova não vale.
