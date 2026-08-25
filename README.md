@@ -22,6 +22,25 @@ backtest de mentir.
 | 🧠 **[cerebro-quant](https://github.com/rodrigogvieira98/cerebro-quant)** | O núcleo de decisão do Radar: 5 portões mecânicos onde **mudez conta como falha**, e orçamento de tentativas derivado da distribuição de p-valores. 597 testes. |
 | 🦇 **[batman-os](https://github.com/rodrigogvieira98/batman-os)** | Governança de engenharia como sistema operacional: 283 regras determinísticas que auditam um repositório inteiro. O LLM entra por último. 1.500+ testes, `mypy --strict`. |
 
+```mermaid
+flowchart LR
+    P["Radar Preditivo<br/>plataforma em produção<br/>~111 mil linhas — privado"]
+    E["estudo de caso<br/>arquitetura, escala e<br/>os problemas difíceis"]
+    C["cerebro-quant<br/>o núcleo de decisão<br/>597 testes, roda sozinho"]
+    B["batman-os<br/>a governança em código<br/>283 regras determinísticas"]
+
+    P -->|"a história, sem código de produto"| E
+    P -->|"extrato executável"| C
+    B -->|"audita — e reprova"| P
+
+    classDef priv fill:#e0e7ff,stroke:#4f46e5,color:#1e1b4b
+    classDef pub fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class P priv
+    class E,C,B pub
+```
+
+<sub>Verde = público. O produto em si continua fechado.</sub>
+
 ### Como eu trabalho
 
 - **Medir antes de presumir.** Se é presunção, digo que é e vou conferir — não construo em cima.
