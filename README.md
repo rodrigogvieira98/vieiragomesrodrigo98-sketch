@@ -2,7 +2,7 @@
 
 **Construo sistemas quantitativos que se recusam a acreditar nos próprios resultados.**
 
-🇧🇷 Português · 🇪🇸 Español · 🇺🇸 English
+🇧🇷 Português · 🇪🇸 Español · 🇺🇸 English — os READMEs dos três projetos abaixo estão nos três idiomas.
 
 ---
 
